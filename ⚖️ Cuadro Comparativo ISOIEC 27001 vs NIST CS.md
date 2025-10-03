@@ -1,0 +1,6 @@
+#CuadrosComparativos #Desventajas #Ventajas 
+
+| Aspecto        | 🔐 **ISO/IEC 27001** | 🛡️ **NIST Cybersecurity Framework (CSF)** |
+|----------------|----------------------|-------------------------------------------|
+| ✅ **Ventajas** | - 🌍 Reconocida internacionalmente como estándar.<br>- 📜 Es **certificable**, genera confianza y credibilidad.<br>- 🔄 Basada en el ciclo **PDCA (Plan-Do-Check-Act)**.<br>- 📊 Ofrece un enfoque **sistemático de gestión de riesgos**. | - ⚡ **Flexible y adaptable** a distintos sectores y tamaños.<br>- 🧩 Estructurada en 5 funciones: **Identificar, Proteger, Detectar, Responder y Recuperar**.<br>- 📈 Permite **priorizar acciones de ciberseguridad**.<br>- 💡 Guía **práctica y accesible** para iniciar estrategias. |
+| ❌ **Desventajas** | - 💰 **Costosa de implementar y certificar**, difícil para pymes.<br>- ⏳ Requiere **mucho tiempo y recursos** para mantener el SGSI.<br>- 📚 Puede ser percibida como **rígida**.<br>- ⚙️ Necesita constante **actualización frente a nuevas amenazas**. | - 🚫 **No es certificable**, no aporta validación externa.<br>- 🇺🇸 Más reconocida en **EE.UU.** que a nivel global.<br>- 📑 Menos detallada en requisitos formales que ISO.<br>- 🔍 Requiere **adaptación a normativas locales** en cada país. |
